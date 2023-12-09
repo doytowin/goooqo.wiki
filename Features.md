@@ -1,0 +1,198 @@
+Features
+---
+
+## Checklist for Features
+
+### SQL Mapping Features
+- [ ] WHERE
+  - [ ] Suffix
+    - [x] Ne
+    - [x] Not
+    - [x] Eq
+    - [x] Lt
+    - [x] Le
+    - [x] Gt
+    - [x] Ge
+    - [x] Lt
+    - [x] Null
+    - [x] NotNull
+    - [x] In
+    - [x] NotIn
+    - [x] Like
+    - [ ] Contain
+    - [ ] Start
+    - [ ] End
+    - [ ] NotLike
+    - [ ] NotContain
+    - [ ] NotStart
+    - [ ] NotEnd
+  - [x] Or
+    - [x] statement
+    - [ ] statement group
+  - [ ] Subquery
+  - [ ] DomainPath
+  - [ ] General
+  - [x] Page
+  - [ ] Sort
+- [ ] Geo
+  - [ ] Box
+  - [ ] Circle
+  - [ ] GeoCollection
+  - [ ] GeoLine
+  - [ ] GeoMultiLine
+  - [ ] GeoMultiPoint
+  - [ ] GeoMultiPolygon
+  - [ ] GeoPoint
+  - [ ] GeoPolygon
+  - [ ] GeoShape
+  - [ ] GeoType
+  - [ ] Near
+  - [ ] NearSphere
+  - [ ] Point
+- [ ] Statement
+  - [x] SELECT by id
+  - [x] SELECT by Query
+  - [x] UPDATE
+  - [x] UPDATE partial
+  - [ ] UPDATE partial by Query
+  - [x] DELETE by id
+  - [x] DELETE by Query
+  - [x] CREATE
+  - [ ] CREATE Multi
+- [ ] Dialect
+  - [ ] SQLite
+  - [ ] MySQL
+  - [ ] Oracle
+  - [ ] SQL Server
+- [ ] Aggregation
+  - [ ] Prefix
+    - [ ] sum
+    - [ ] max
+    - [ ] min
+    - [ ] avg
+    - [ ] first
+    - [ ] last
+    - [ ] stdDevPop("stddev_pop")
+    - [ ] stdDevSamp("stddev_samp")
+    - [ ] stdDev("stddev")
+    - [ ] addToSet
+    - [ ] push
+    - [ ] count
+  - [ ] Group By
+  - [ ] Having
+
+### Interface Features
+
+- [ ] DataAccess(Core)
+  - [x] Get(ID)
+  - [x] Query(Q)
+  - [x] Count(Q)
+  - [x] Page(Q)
+  - [x] Create(E)
+  - [ ] CreateMulti(E[])
+  - [x] Update(E)
+  - [x] PatchOne(E)
+  - [ ] Patch(E Q)
+  - [x] DeleteById(ID)
+  - [x] Delete(Q)
+- [ ] Field Type (Language Based)
+  - [x] int
+  - [x] bool
+  - [x] string
+  - [x] array
+  - [ ] time
+- [ ] Dynamic Table Name
+  - [ ] Get(W)
+  - [ ] Query(Q)
+  - [ ] Count(Q)
+  - [ ] Create(E)
+  - [ ] CreateMulti(E[])
+  - [ ] Update(E)
+  - [ ] PatchOne(E)
+  - [ ] Patch(E Q)
+  - [ ] DeleteById(W)
+  - [ ] Delete(Q)
+- [ ] AssociativeTable
+  - [ ] Create
+  - [ ] Delete
+  - [ ] Query
+- [ ] Related Query
+  - [ ] query
+  - [ ] count
+  - [ ] aggregate
+- Others
+  - [ ] Multi @Id
+- [ ] TPC-H(Final Goal)
+  - [ ] Q01
+  - [ ] Q02
+  - [ ] Q03
+  - [ ] Q04
+  - [ ] Q05
+  - [ ] Q06
+  - [ ] Q07
+  - [ ] Q08
+  - [ ] Q09
+  - [ ] Q10
+  - [ ] Q11
+  - [ ] Q12
+  - [ ] Q13
+  - [ ] Q14
+  - [ ] Q15
+  - [ ] Q16
+  - [ ] Q17
+  - [ ] Q18
+  - [ ] Q19
+  - [ ] Q20
+  - [ ] Q21
+  - [ ] Q22
+
+### Generator Features
+- [ ] Processor Support
+
+### Web Features
+- [ ] Controller
+  - [ ] EIQ Controller (EIQEE)
+    - [x] Get /id
+    - [x] Page /
+    - [ ] Post /
+    - [ ] Put /id
+    - [ ] Patch /id
+    - [ ] PatchByQuery /
+    - [ ] Delete /id
+    - [ ] DeleteByQuery /
+  - [ ] RestController (EIQRS)
+    - [ ] Get /id
+    - [ ] Query /
+    - [ ] Page /
+    - [ ] Post /
+    - [ ] Put /id
+    - [ ] Patch /id
+    - [ ] PatchByQuery /
+    - [ ] Delete /id
+    - [ ] DeleteByQuery /
+  - [ ] Dynamic Controller
+    - [ ] Get /id
+    - [ ] Query /
+    - [ ] Page /
+    - [ ] Post /
+    - [ ] Put /id
+    - [ ] Patch /id
+    - [ ] PatchByQuery /
+    - [ ] Delete /id
+    - [ ] DeleteByQuery /
+- [ ] i18n
+- [ ] Exception
+- [ ] Validation
+- [ ] ErrorCode
+  - [ ] SUCCESS
+  - [ ] INTERNAL_ERROR
+  - [ ] REQUEST_BODY_ERROR
+  - [ ] ARGUMENT_TYPE_MISMATCH
+  - [ ] ARGUMENT_FORMAT_ERROR
+  - [ ] ARGUMENT_VALIDATION_FAILED
+  - [ ] HTTP_METHOD_NOT_SUPPORTED
+  - [ ] DUPLICATE_KEY_EXCEPTION
+  - [ ] FILE_UPLOAD_OVER_MAX_SIZE
+  - [x] ENTITY_NOT_FOUND
+- [ ] Cache
+- [ ] Tx
