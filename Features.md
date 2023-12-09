@@ -1,9 +1,7 @@
-Features
+Checklist for Features
 ---
 
-## Checklist for Features
-
-### SQL Mapping Features
+## SQL Mapping Features
 - [ ] WHERE
   - [ ] Suffix
     - [x] Ne
@@ -81,7 +79,7 @@ Features
   - [ ] Group By
   - [ ] Having
 
-### Interface Features
+## Interface Features
 
 - [ ] DataAccess(Core)
   - [x] Get(ID)
@@ -146,10 +144,10 @@ Features
   - [ ] Q21
   - [ ] Q22
 
-### Generator Features
+## Generator Features
 - [ ] Processor Support
 
-### Web Features
+## Web Features
 - [ ] Controller
   - [ ] EIQ Controller (EIQEE)
     - [x] Get /id
