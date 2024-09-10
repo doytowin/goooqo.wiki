@@ -83,8 +83,5 @@ This will generate and execute the following SQL:
 SELECT id, name, score, memo FROM t_user WHERE score < ? LIMIT 10 OFFSET 0
 ```
 
-### Related Documents
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td></td><td>Define an entity object</td><td></td><td><a href="entity-mapping/entity-object.md">entity-object.md</a></td></tr><tr><td></td><td>Define a query object</td><td></td><td><a href="query-conditions/query-object/">query-object</a></td></tr><tr><td></td><td>Create DataAccess</td><td></td><td><a href="api/crud.md">crud.md</a></td></tr><tr><td></td><td>Database Connection</td><td></td><td><a href="api/connection.md">connection.md</a></td></tr><tr><td></td><td>Transaction</td><td></td><td><a href="api/transaction.md">transaction.md</a></td></tr></tbody></table>
 
 
