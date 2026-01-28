@@ -47,11 +47,11 @@ We define an entity object and a query object for the table:
 package main
 
 import (
-	. "github.com/doytowin/goooqo"
+	"github.com/doytowin/goooqo/core"
 )
 
 type UserEntity struct {
-	Int64Id
+	core.Int64Id
 	Name  *string `json:"name"`
 	Score *int    `json:"score"`
 	Memo  *string `json:"memo"`
@@ -62,7 +62,7 @@ func (u UserEntity) GetTableName() string {
 }
 
 type UserQuery struct {
-	PageQuery
+	core.PageQuery
 	ScoreLt   *int
 	MemoStart *string
 	// ...
