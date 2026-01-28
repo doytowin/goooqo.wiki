@@ -1,6 +1,4 @@
-# Quickstart
-
-### Init Project
+## Init Project
 
 First, use `go mod init` to initialize the project and add GoooQo by:
 
@@ -37,7 +35,7 @@ driver=sqlite3
 data_source=./test.db
 ```
 
-### Build DataAccess
+## Build DataAccess
 
 Suppose we have the following user table in `test.db`:
 
