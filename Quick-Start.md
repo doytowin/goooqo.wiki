@@ -1,13 +1,10 @@
-Welcome to the wiki for GoooQo!
-
-# Quickstart
-
-### Init Project
+## Init Project
 
 First, use `go mod init` to initialize the project and add GoooQo by:
 
 ```
-go get -u github.com/doytowin/goooqo
+go get -u github.com/doytowin/goooqo/core
+go get -u github.com/doytowin/goooqo/rdb
 ```
 
 Then, initialize the database connection and transaction manager as follows:
@@ -22,7 +19,8 @@ import (
 )
 
 func main() {
-	db, _ := sql.Open("sqlite3", "./test.db")
+	db := rdb.Connect("local.properties")
+	defer rdb.Disconnect(db)
 
 	tm := rdb.NewTransactionManager(db)
 
@@ -30,7 +28,14 @@ func main() {
 }
 ```
 
-### Build DataAccess
+The `local.properties` contains the database connection information:
+
+```properties
+driver=sqlite3
+data_source=./test.db
+```
+
+## Build DataAccess
 
 Suppose we have the following user table in `test.db`:
 
@@ -38,7 +43,6 @@ Suppose we have the following user table in `test.db`:
 
 We define an entity object and a query object for the table:
 
-{% code title="user.go" %}
 ```go
 package main
 
@@ -64,7 +68,6 @@ type UserQuery struct {
 	// ...
 }
 ```
-{% endcode %}
 
 The fields of the entity object correspond to the columns of the table, and the fields of the query object are based on the query conditions of the requirements.
 
@@ -82,6 +85,3 @@ This will generate and execute the following SQL:
 ```sql
 SELECT id, name, score, memo FROM t_user WHERE score < ? LIMIT 10 OFFSET 0
 ```
-
-
-
