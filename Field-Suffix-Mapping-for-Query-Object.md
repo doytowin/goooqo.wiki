@@ -3,7 +3,7 @@
 
 ```go
 type UserQuery struct {
-    goooqo.PageQuery
+    core.PageQuery
     IdGt         *int     // id > ?
     IdIn         *[]int   // id IN (?,?,?)
     EmailContain *string  // email LIKE "%value%"
