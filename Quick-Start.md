@@ -76,7 +76,7 @@ Then we define a `userDataAccess` to access the table:
 ```go
 userDataAccess := rdb.NewTxDataAccess[UserEntity](tm)
 
-userQuery := UserQuery{PageQuery: PageQuery{PageSize: P(10)}, ScoreLt: P(80)}
+userQuery := UserQuery{PageQuery: PageQuery{Size: 10}, ScoreLt: P(80)}
 userEntities, err := userDataAccess.Query(ctx, userQuery)
 ```
 
